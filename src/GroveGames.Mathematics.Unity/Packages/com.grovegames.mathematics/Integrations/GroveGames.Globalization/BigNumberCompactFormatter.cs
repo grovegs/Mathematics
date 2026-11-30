@@ -12,12 +12,6 @@ namespace GroveGames.Mathematics.Unity
             return CompactFormatter.TryFormat(value.Mantissa, value.Exponent, rounding, destination, out charsWritten);
         }
 
-        public static BigNumber Round(BigNumber value, NumberRounding rounding)
-        {
-            CompactFormatter.Round(value.Mantissa, value.Exponent, rounding, out var mantissa, out var exponent);
-            return new BigNumber(mantissa, exponent);
-        }
-
         public static bool TryParse(ReadOnlySpan<char> text, out BigNumber value)
         {
             if (!CompactFormatter.TryParse(text, out double mantissa, out long exponent))
