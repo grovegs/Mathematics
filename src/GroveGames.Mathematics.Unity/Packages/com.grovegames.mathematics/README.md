@@ -1,7 +1,7 @@
 # GroveGames.Mathematics
 
 [![Build Status](https://github.com/grovegs/Mathematics/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/release.yml)
-[![Tests](https://github.com/grovegs/Mathematics/actions/workflows/tests.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/tests.yml)
+[![Checks](https://github.com/grovegs/Mathematics/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Mathematics)](https://www.nuget.org/packages/GroveGames.Mathematics)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Mathematics)](https://github.com/grovegs/Mathematics/releases/latest)
 
