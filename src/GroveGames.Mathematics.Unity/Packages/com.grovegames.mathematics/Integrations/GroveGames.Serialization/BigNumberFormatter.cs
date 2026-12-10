@@ -1,8 +1,10 @@
 using GroveGames.Serialization;
+using Unity.Scripting.LifecycleManagement;
 
 namespace GroveGames.Mathematics.Unity
 {
     [Formatter]
+    [NoAutoStaticsCleanup]
     public sealed class BigNumberFormatter : IFormatter<BigNumber>
     {
         private static readonly FieldTable s_fields = new("mantissa", "exponent");
