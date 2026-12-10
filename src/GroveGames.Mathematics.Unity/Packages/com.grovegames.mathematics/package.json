@@ -3,7 +3,7 @@
   "version": "0.8.0",
   "displayName": "GroveGames.Mathematics",
   "description": "Deterministic random numbers, big numbers and shuffle bags for .NET and Unity",
-  "unity": "2022.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Mathematics",
   "changelogUrl": "https://github.com/grovegs/Mathematics/releases",
   "licensesUrl": "https://github.com/grovegs/Mathematics/blob/main/LICENSE",
