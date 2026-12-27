@@ -1,11 +1,11 @@
 # GroveGames.Mathematics
 
+Deterministic random numbers, big numbers for idle games and shuffle bags, in C# for Unity and .NET.
+
 [![Build Status](https://github.com/grovegs/Mathematics/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Mathematics/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Mathematics)](https://www.nuget.org/packages/GroveGames.Mathematics)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Mathematics)](https://github.com/grovegs/Mathematics/releases/latest)
-
-Deterministic random numbers, big numbers and shuffle bags for .NET and Unity
 
 ## Features
 
@@ -47,20 +47,20 @@ Integer ranges include both ends: `NextInt(10)` returns 0 to 10, and `NextInt(1,
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.Mathematics` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.Mathematics` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/Mathematics.git?path=src/GroveGames.Mathematics.Unity/Packages/com.grovegames.mathematics`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/Mathematics.git?path=src/GroveGames.Mathematics.Unity/Packages/com.grovegames.mathematics`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 

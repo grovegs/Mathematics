@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Deterministic random numbers, big numbers and shuffle bags for .NET and Unity</Description>
-    <PackageTags>mathematics;random;big-number;shuffle-bag;unity</PackageTags>
+    <Description>Deterministic random numbers, big numbers for idle games and shuffle bags, in C# for Unity and .NET.</Description>
+    <PackageTags>random;big-numbers;idle-game;unity;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
