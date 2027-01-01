@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Mathematics.Tests;
+namespace GroveGames.Mathematics.Tests;
 
 public sealed class RandomNumberGeneratorTests
 {
