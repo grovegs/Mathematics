@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Mathematics;
+namespace GroveGames.Mathematics;
 
 public interface IRandomNumberGenerator
 {
