@@ -2,7 +2,7 @@
   "name": "com.grovegames.mathematics",
   "version": "0.9.0",
   "displayName": "GroveGames.Mathematics",
-  "description": "Deterministic random numbers, big numbers and shuffle bags for .NET and Unity",
+  "description": "Deterministic random numbers, big numbers for idle games and shuffle bags, in C# for Unity and .NET.",
   "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Mathematics",
   "changelogUrl": "https://github.com/grovegs/Mathematics/releases",
