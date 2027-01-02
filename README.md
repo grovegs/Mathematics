@@ -1,6 +1,6 @@
 # GroveGames.Mathematics
 
-Deterministic random numbers, big numbers for idle games and shuffle bags, in C# for Unity and .NET.
+Random numbers you can repeat from a seed, numbers big enough for idle games, and shuffle bags. C# for Unity and .NET.
 
 [![Build Status](https://github.com/grovegs/Mathematics/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Mathematics/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Mathematics/actions/workflows/checks.yml)
