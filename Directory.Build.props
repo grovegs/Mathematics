@@ -26,7 +26,7 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Deterministic random numbers, big numbers for idle games and shuffle bags, in C# for Unity and .NET.</Description>
+    <Description>Random numbers you can repeat from a seed, numbers big enough for idle games, and shuffle bags. C# for Unity and .NET.</Description>
     <PackageTags>random;big-numbers;idle-game;unity;gamedev</PackageTags>
   </PropertyGroup>
 
